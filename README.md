@@ -8,7 +8,7 @@ Slack · Discord · Telegram에서 내 컴퓨터의 AI 코딩 에이전트(Claud
 1. [최신 버전](https://github.com/BJ-Kim/agent-hub-releases/releases/latest)에서 `Agent-Hub_<버전>_aarch64.dmg`를 받습니다.
 2. 받은 파일을 열고 Agent Hub를 Applications 폴더로 끌어다 놓습니다.
 3. Agent Hub를 엽니다. 이 앱은 아직 Apple의 확인(공증)을 받지 않아서 처음 한 번은 macOS가 열기를 막습니다. 아래 둘 중 하나로 엽니다.
-   - 시스템 설정 → 개인정보 보호 및 보안으로 가서 아래쪽의 Agent Hub 옆 `그래도 열기`를 누릅니다.
+   - 시스템 설정 → 개인정보 보호 및 보안으로 가서 아래로 내린 뒤 `그래도 열기`를 누릅니다. 경고가 한 번 더 뜨면 `열기`를 누릅니다. ([Apple 안내](https://support.apple.com/ko-kr/102445))
    - 또는 터미널에서 다음을 한 번 실행합니다.
 
      ```sh
