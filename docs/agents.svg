@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 98">
+  <defs>
+    <g id="bot" stroke="#22231f" stroke-width="3" stroke-linejoin="round">
+      <path fill="var(--shell,currentColor)" d="M24 93q1-19 32-19t32 19Z"/>
+      <path fill="#fffbee" d="M47 74h18v8l-9 8-9-8Z"/>
+      <path fill="currentColor" d="M14 41h84v21H14z"/>
+      <rect x="21" y="23" width="70" height="56" rx="18" fill="currentColor"/>
+      <path d="M29 38Q31 30 43 30" fill="none" stroke="#fff" opacity=".65" stroke-linecap="round"/>
+      <rect x="29" y="41" width="54" height="29" rx="12" fill="#262720"/>
+      <path d="M44 50v10m24-10v10" fill="none" stroke="#fffaeb" stroke-width="5" stroke-linecap="round"/>
+      <path d="M53 59q3 4 6 0" fill="none" stroke="#fffaeb" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <symbol id="a0" viewBox="0 0 112 98">
+    <g stroke="#22231f" stroke-width="3" stroke-linecap="round">
+      <path d="M56 25V10"/><circle cx="56" cy="9" r="5.5" fill="#fe613d"/>
+      <use href="#bot" color="#ff794b"/>
+      <path d="M31 65Q34 76 50 74" fill="none"/><rect x="45" y="70" width="12" height="7" rx="3.5" fill="#fffaeb"/>
+      <path d="M18 37Q23 22 35 20M96 37Q91 22 79 20" fill="none"/>
+      <path fill="#22231f" stroke-width="1" d="m51 83 5 3 5-3v7l-5-3-5 3z"/>
+    </g>
+  </symbol>
+  <symbol id="a1" viewBox="0 0 112 98">
+    <g stroke="#22231f" stroke-width="3" stroke-linejoin="round">
+      <use href="#bot" color="#9da2ff"/>
+      <path fill="#a6a8ff" d="M23 34C24 4 75-3 87 30l-34-2-16 5Z"/>
+      <path fill="#c5c6ff" d="M42 32Q67 17 102 33Q75 32 66 38Z"/>
+      <path d="m47 15-5 4 5 3m10-7 5 4-5 3" stroke-width="2" stroke-linecap="round" fill="none"/>
+      <path d="M23 40h14m40 0h12" stroke-width="2"/>
+    </g>
+  </symbol>
+  <symbol id="a2" viewBox="0 0 112 98">
+    <g stroke="#22231f" stroke-width="3" stroke-linejoin="round">
+      <path d="M46 27Q40 6 24 9q2 12 22 18Zm4 0Q48 7 69 5q-3 17-19 22Z" fill="#92d6a7"/>
+      <use href="#bot" color="#95d9b5"/>
+      <rect x="27" y="41" width="27" height="28" rx="10" fill="none" stroke="#fffbee" stroke-width="2"/>
+      <rect x="58" y="41" width="27" height="28" rx="10" fill="none" stroke="#fffbee" stroke-width="2"/>
+      <path d="M54 51h4" stroke="#fffbee"/>
+    </g>
+  </symbol>
+</svg>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Slack, Discord, Telegram에서 프로젝트마다 AI 팀을 꾸려 보세요. 매니저에게 맡기거나 @이름으로 직접 부르면 내 Mac의 Codex와 Claude Code가 일합니다."><title>Agent Hub by Permact — 메신저에서 운영하는 프로젝트별 AI 팀</title>
+<link rel="canonical" href="https://bj-kim.github.io/agent-hub-releases/ko/"><link rel="alternate" hreflang="ko" href="https://bj-kim.github.io/agent-hub-releases/ko/"><link rel="alternate" hreflang="en" href="https://bj-kim.github.io/agent-hub-releases/">
+<meta property="og:url" content="https://bj-kim.github.io/agent-hub-releases/ko/"><meta property="og:title" content="Agent Hub by Permact — 메신저에서 운영하는 프로젝트별 AI 팀"><meta property="og:description" content="Slack, Discord, Telegram에서 프로젝트마다 AI 팀을 꾸려 보세요. 매니저에게 맡기거나 @이름으로 직접 부르면 내 Mac의 Codex와 Claude Code가 일합니다.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://bj-kim.github.io/agent-hub-releases/card.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.png"><link rel="stylesheet" href="../site.css">
+<script type="module" src="../site.mjs"></script></head>
+<body>
+<header><nav class="wrap"><a class="brand" href="https://bj-kim.github.io/agent-hub-releases/ko/"><img src="../icon.png" alt="" width="36" height="36">Agent Hub <small>by Permact</small></a>
+<div class="menu"><a href="#teams">팀 구성</a><a href="#start">시작 가이드</a><a href="https://bj-kim.github.io/agent-hub-gallery/">갤러리 ↗</a></div>
+<a id="locale" lang="en" href="../">English</a><a class="github" href="https://github.com/BJ-Kim/agent-hub-releases">GitHub ↗</a></nav></header>
+<main>
+<section class="hero wrap">
+  <div class="intro">
+    <div class="eyebrow"><i></i> Slack &nbsp; / &nbsp; Discord &nbsp; / &nbsp; Telegram</div>
+    <h1>프로젝트마다<br>채팅방 하나,<br><em>나만의 AI 팀.</em></h1>
+    <p>평소 쓰는 메신저에서 매니저에게 맡기거나 <b>@이름</b>으로 담당자를 직접 부르세요. 내 Mac의 프로젝트 폴더에서 Codex와 Claude Code가 일합니다.</p>
+    <div class="cta"><a class="btn primary" href="https://github.com/BJ-Kim/agent-hub-releases/releases/latest/download/Agent-Hub_aarch64.dmg"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M17.1 1.3c.2 2.6-2.2 5.4-4.8 5.2-.2-2.6 2.1-5.1 4.8-5.2ZM20.8 8.3c-4.1 2.6-2.6 7.5.7 8.8-1.5 3.6-3.4 6-5.3 5.9-1.6-.1-2.2-.9-3.8-.9-1.5 0-2.8 1-4.1.9C5.6 22.9 2 16.8 2.7 12.1 3.1 8.8 5.6 6.5 8.4 6.5c1.6 0 3 .9 4 .9s2.5-1.1 4.4-1.1c1.6 0 3 .6 4 2Z"/></svg>Mac용 다운로드</a><a href="#start" class="guide">설치 안내 ↓</a></div>
+    <small>Apple Silicon · macOS 13+ · AI CLI 설치 및 로그인 필요</small>
+  </div>
+  <div class="stage" id="demo" aria-label="예시 대화 체험">
+    <div class="window">
+      <div class="bar"><label><span>#</span><select id="project" aria-label="프로젝트"><option value="shop-api">shop-api</option><option value="landing-page">landing-page</option><option value="trend-desk">trend-desk</option></select></label><span class="tag">예시 팀 체험</span></div>
+      <div class="roster"><div><svg viewBox="0 0 112 98" aria-hidden="true"><use href="../agents.svg#a0"/></svg><b></b><small></small></div><div><svg viewBox="0 0 112 98" aria-hidden="true"><use href="../agents.svg#a1"/></svg><b></b><small></small></div><div><svg viewBox="0 0 112 98" aria-hidden="true"><use href="../agents.svg#a2"/></svg><b></b><small></small></div></div>
+      <div class="routes"><button data-route="0" aria-pressed="true">매니저에게 맡기기</button><button data-route="1" aria-pressed="false">@직접 호출</button><button data-route="2" aria-pressed="false">스레드 답글</button></div>
+      <div id="chat" aria-live="polite" aria-atomic="true"></div>
+      <button id="next"></button>
+    </div>
+    <small>예시 대화입니다. 로그인이나 실제 AI 호출 없이 체험할 수 있습니다.</small>
+  </div>
+</section>
+<section class="tinted" id="tour"><div class="wrap split">
+<div><div class="eyebrow">01 / 앱 둘러보기</div>
+<h2>프로젝트가 바뀌면<br>팀도 바뀝니다.</h2>
+<p>채널이나 Telegram 주제를 폴더와 연결하세요. 에이전트마다 역할, 모델, 권한과 대화 기록이 있습니다. 매니저가 직접 답하거나 담당자 한 명에게 한 번 위임합니다. 연결된 스레드에서 답하면 그 담당자와 이어집니다.</p>
+<button class="text" id="watch">▶ &nbsp;짧은 시연 영상 5편 보기</button>
+</div><a href="../workspace.jpg" class="actual"><img loading="lazy" width="1980" height="1245" src="../workspace.jpg" alt="에이전트 4명과 예약 3개가 있는 Agent Hub 예시 화면"></a>
+</div></section>
+<dialog id="cinema"><form method="dialog"><button aria-label="닫기">✕</button></form><h3>팀 사용 예시 · 샘플 데이터</h3>
+<video controls playsinline preload="none" muted></video><div><button data-clip="../manager.mp4">매니저에게 맡기기</button><button data-clip="../direct.mp4">@직접 호출</button><button data-clip="../thread.mp4">스레드 답글</button><button data-clip="../projects.mp4">프로젝트 전환</button><button data-clip="../templates.mp4">팀 구성 공유</button></div></dialog>
+<section id="teams" class="wrap block">
+<div class="eyebrow">02 / 팀 템플릿</div>
+<h2>매니저와 함께 일할 팀을 꾸려 보세요.</h2>
+<p>먼저 프로젝트를 연결하세요. 두 명의 역할과 엔진을 선택하고 아래 명령을 메신저에 한 줄씩 보내면 읽기 권한으로 추가됩니다. 공유 링크에는 예시 팀 종류와 역할, 엔진만 들어갑니다.</p>
+<div class="builder">
+ <div class="presets"><button data-team="0"><b>개발 팀</b><small># shop-api</small></button><button data-team="1"><b>출시 팀</b><small># landing-page</small></button><button data-team="2"><b>리서치 팀</b><small># trend-desk</small></button></div>
+ <div class="settings">
+ <div class="agent"><b></b><select aria-label="역할 1"><option value="developer">developer</option><option value="reviewer">reviewer</option><option value="planner">planner</option><option value="designer">designer</option><option value="marketer">marketer</option></select><select aria-label="엔진 1"><option value="codex">codex</option><option value="claude">claude</option></select></div><div class="copy"><code id="command0"></code><button data-copy="command0">복사</button></div><div class="agent"><b></b><select aria-label="역할 2"><option value="developer">developer</option><option value="reviewer">reviewer</option><option value="planner">planner</option><option value="designer">designer</option><option value="marketer">marketer</option></select><select aria-label="엔진 2"><option value="codex">codex</option><option value="claude">claude</option></select></div><div class="copy"><code id="command1"></code><button data-copy="command1">복사</button></div>
+ <div class="share"><button id="share" class="btn">팀 링크 복사 ↗</button><span id="status" role="status"></span></div>
+ </div></div>
+<details><summary>반복 업무 예약 문구 5개</summary>
+<p>해당 자료가 있는 프로젝트에서 필요한 문구를 골라 보내세요. 담당자의 권한과 등록 후 표시되는 다음 실행 시간을 확인하세요. 실행 시점에 Mac이 깨어 있고 앱이 실행 중이어야 합니다.</p>
+<div class="copy"><code id="schedule0">평일 오전 9시마다 어제 커밋을 읽고 검토가 필요한 변경만 알려줘.</code><button data-copy="schedule0">복사</button></div><div class="copy"><code id="schedule1">월요일 오전 10시마다 의존성 보고서를 읽고 새 실패만 알려줘.</code><button data-copy="schedule1">복사</button></div><div class="copy"><code id="schedule2">평일 오후 5시마다 출시 체크리스트에서 미완료 항목만 알려줘.</code><button data-copy="schedule2">복사</button></div><div class="copy"><code id="schedule3">매일 낮 12시에 최신 트렌드 보고서와 어제 보고서를 비교하고 새 주제만 알려줘.</code><button data-copy="schedule3">복사</button></div><div class="copy"><code id="schedule4">매주 금요일 오후 4시에 이번 주 회의록을 읽고 결론 나지 않은 안건을 알려줘.</code><button data-copy="schedule4">복사</button></div></details>
+</section>
+<section class="tinted" id="start"><div class="wrap block">
+<div class="eyebrow">03 / 시작 가이드</div>
+<h2>설치부터 첫 답변까지.</h2>
+<ol>
+<li><h3>Mac 준비</h3><p>Codex CLI 또는 Claude Code를 설치하고 로그인한 뒤 터미널에서 실행해 보세요. DMG를 열고 Agent Hub를 응용 프로그램으로 옮겨 실행하세요.</p></li>
+<li><h3>메신저 하나 연결</h3><p>비공개 테스트 공간을 권장합니다. Slack은 안내에 따라 앱 생성, 앱 토큰 입력, 앱 설치, 봇 토큰 입력 순으로 진행합니다. Discord는 봇 초대 단계를, Telegram은 BotFather 토큰 등록을 진행한 뒤 소유자 확인을 마치세요.</p></li>
+<li><h3>연습 폴더 연결</h3><p>앱에서 프로젝트를 만들고 채널이나 주제를 연결하세요. 비공개 자료가 없는 예시 폴더를 선택하고 읽기 권한으로 시작하세요. 지시할 수 있는 사람도 확인하세요.</p></li>
+<li><h3>팀에 요청</h3><p>채널에 “이 폴더에 어떤 파일이 있어?”라고 보내세요. 위 템플릿에서 팀원을 추가한 뒤 <b>@Minsu README를 설명해줘</b>처럼 메시지 맨 앞에 @와 정확한 이름을 적으세요.</p></li>
+</ol>
+<div class="cta"><a class="btn primary" href="https://github.com/BJ-Kim/agent-hub-releases/releases/latest/download/Agent-Hub_aarch64.dmg"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M17.1 1.3c.2 2.6-2.2 5.4-4.8 5.2-.2-2.6 2.1-5.1 4.8-5.2ZM20.8 8.3c-4.1 2.6-2.6 7.5.7 8.8-1.5 3.6-3.4 6-5.3 5.9-1.6-.1-2.2-.9-3.8-.9-1.5 0-2.8 1-4.1.9C5.6 22.9 2 16.8 2.7 12.1 3.1 8.8 5.6 6.5 8.4 6.5c1.6 0 3 .9 4 .9s2.5-1.1 4.4-1.1c1.6 0 3 .6 4 2Z"/></svg>Mac용 다운로드</a><a class="guide" href="https://github.com/BJ-Kim/agent-hub-releases/releases">업데이트 내역 ↗</a></div>
+</div></section>
+<section class="wrap block" id="trust"><div class="eyebrow">04 / 연결 전 확인</div><h2>권한과 개인정보</h2>
+<details><summary>작업과 데이터는 어디로 이동하나요?</summary><p>Agent Hub가 메신저에 직접 연결하고 Mac 또는 설정한 SSH 호스트에서 CLI를 실행합니다. 메시지는 메신저를 거치며 프롬프트와 관련 파일은 로그인한 AI 제공업체로 전달될 수 있습니다. 작업 기록과 봇 인증 정보는 로컬에 저장됩니다. 이 데모는 실제 계정에 연결하지 않습니다.</p></details>
+<details><summary>누가 명령을 실행할 수 있나요?</summary><p>비공개 채널에서 소유자와 허용된 사용자를 확인하세요. 변경 가능한 범위는 에이전트 권한과 CLI 설정에 따릅니다. 예약 작업은 담당자의 권한을 사용합니다. 명령 실행이나 네트워크 접근이 가능한 확장 기능은 설치 전에 검토하세요. 토큰과 비공개 로그를 게시하지 마세요.</p></details>
+<details><summary>AI 구독이나 한도가 끝나면 어떻게 하나요?</summary><p>엔진을 직접 바꾸면 남아 있는 기록으로 인계 내용을 구성합니다. 새 제공업체에 전달할 정보에 주의하세요. 멈춘 예약은 시험 실행해도 멈춘 상태입니다. 다음 회차부터 실행하려면 별도로 재개하세요.</p></details>
+<details><summary>사용 비용은 어떻게 되나요?</summary><p>Mac 설치 파일은 무료로 받을 수 있습니다. AI와 메신저 서비스의 요금과 한도는 그대로 적용됩니다. 앱은 설치 파일로 배포하며 갤러리 패키지는 소스가 공개됩니다.</p></details>
+</section></main>
+<footer><div class="wrap"><strong>Agent Hub by Permact</strong><a href="https://bj-kim.github.io/agent-hub-gallery/">갤러리 ↗</a><a href="https://github.com/BJ-Kim/agent-hub-releases/discussions">의견 남기기 ↗</a><a href="https://github.com/BJ-Kim/agent-hub-releases/issues">버그 신고 ↗</a></div></footer>
+</body></html>
