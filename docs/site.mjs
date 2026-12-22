@@ -16,11 +16,13 @@ const roleLabel = (role) =>
       }[role]
     : role[0].toUpperCase() + role.slice(1);
 let route = 0;
-const project = $('#project');
+const channels = $$('[data-project]');
+let projectIndex = 0;
 
 function renderChat(next) {
   route = next;
-  const team = teams[project.selectedIndex];
+  const team = teams[projectIndex];
+  channels.forEach((button, i) => button.setAttribute('aria-pressed', i === projectIndex));
   const names = [t('Manager', '매니저'), ...team.names];
   $$('.roster div').forEach((person, i) => {
     person.querySelector('b').textContent = names[i];
@@ -66,9 +68,14 @@ function renderChat(next) {
     ][route] + '  →';
 }
 $$('[data-route]').forEach((btn, i) => (btn.onclick = () => renderChat(i)));
-project.onchange = () => renderChat(0);
+channels.forEach((button, i) => {
+  button.onclick = () => {
+    projectIndex = i;
+    renderChat(0);
+  };
+});
 $('#next').onclick = () => {
-  if (route === 2) project.selectedIndex = (project.selectedIndex + 1) % teams.length;
+  if (route === 2) projectIndex = (projectIndex + 1) % teams.length;
   renderChat((route + 1) % 3);
 };
 renderChat(0);
