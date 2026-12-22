@@ -51,6 +51,11 @@ Slack·Discord 채널이나 Telegram 주제에 프로젝트 폴더를 연결하�
 
 앱에서 새 버전을 알려 줍니다. 설정 → 일반에서도 업데이트를 확인할 수 있습니다.
 
+## Media
+[Download the media kit](https://crew.fordy.app/FordyCrew-media.zip) · [한영 소개 자료 받기](https://crew.fordy.app/FordyCrew-media.zip)
+
+Two 20-second vertical videos with sample conversations, a desktop screenshot, the app icon and a short introduction in English and Korean.
+
 ## Community and safety
 
 [Gallery](https://bj-kim.github.io/agent-hub-gallery/) · [Releases](https://github.com/BJ-Kim/agent-hub-releases/releases) · [Discussions](https://github.com/BJ-Kim/agent-hub-releases/discussions) · [Report a bug](https://github.com/BJ-Kim/agent-hub-releases/issues/new) · [Permissions and privacy](https://crew.fordy.app/#trust)
