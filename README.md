@@ -6,7 +6,7 @@ Connect one bot in Slack, Telegram or Discord. Give your engineering channel a d
 
 Already using Agent Hub? Choose **Settings → General → Update**. Your projects, agents, schedules and messenger connections carry over. You can keep using `!hub` and `/hub`.
 
-[Download for Mac](https://github.com/BJ-Kim/agent-hub-releases/releases/latest/download/FordyCrew_aarch64.dmg) · [Try the demo](https://crew.fordy.app/#demo) · [Team templates](https://crew.fordy.app/#teams) · [한국어](https://crew.fordy.app/ko/)
+[Download for Mac](https://github.com/BJ-Kim/agent-hub-releases/releases/latest/download/FordyCrew_aarch64.dmg) · [Watch in 20 seconds](https://crew.fordy.app/#film) · [Try the demo](https://crew.fordy.app/#demo) · [Team templates](https://crew.fordy.app/#teams) · [한국어](https://crew.fordy.app/ko/)
 
 [![Sample conversation with a project manager, developer and planner](https://crew.fordy.app/card.png)](https://crew.fordy.app/)
 
@@ -35,6 +35,8 @@ Connect a Slack or Discord channel or a Telegram topic to a project folder. Run 
 [![The desktop app showing four sample agents and recurring work](https://crew.fordy.app/workspace.jpg)](https://crew.fordy.app/#tour)
 
 ## 포디크루로 시작하기
+
+[20초 소개 영상](https://crew.fordy.app/ko/#film) · [매니저에게 환불 오류 조사 맡기기](https://crew.fordy.app/ko/?project=shop-api&route=manager#demo) · [마케터 직접 부르기](https://crew.fordy.app/ko/?project=landing-page&route=direct#demo)
 
 **봇 하나로 프로젝트마다 다른 AI 팀을 운영하세요.** 개발 채널에는 개발자와 기획자를, 출시 채널에는 디자이너와 마케터를 두고 매니저에게 맡기거나 팀원을 직접 부를 수 있습니다.
 

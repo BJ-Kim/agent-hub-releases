@@ -17,7 +17,9 @@ const roleLabel = (role) =>
     : role[0].toUpperCase() + role.slice(1);
 let route = 0;
 const channels = $$('[data-project]');
-let projectIndex = 0;
+const routes = ['manager', 'direct', 'thread'];
+const params = new URLSearchParams(location.search);
+let projectIndex = Math.max(0, teams.findIndex((team) => team.id === params.get('project')));
 
 function renderChat(next) {
   route = next;
@@ -78,7 +80,15 @@ $('#next').onclick = () => {
   if (route === 2) projectIndex = (projectIndex + 1) % teams.length;
   renderChat((route + 1) % 3);
 };
-renderChat(0);
+renderChat(Math.max(0, routes.indexOf(params.get('route'))));
+
+// Copy only validated sample IDs, even when arriving from a campaign URL.
+$('#share-scene').onclick = (event) => {
+  const url = new URL(location.pathname, location.origin);
+  url.search = new URLSearchParams({ project: teams[projectIndex].id, route: routes[route] });
+  url.hash = 'demo';
+  copy(url.href, event.currentTarget);
+};
 
 // A shared URL contains preset IDs and enum values only. No prompts, local paths or tokens.
 const rows = $$('.agent');
@@ -117,7 +127,12 @@ fields.forEach((field) => (field.onchange = updateCommands));
 $$('[data-team]').forEach((button, i) => (button.onclick = () => preset(i)));
 readTemplate();
 const language = $('#locale');
-language.href += location.search + location.hash;
+const alternate = new URL(language.href);
+function syncLanguageLink() {
+  alternate.search = location.search;
+  alternate.hash = location.hash;
+  language.href = alternate.href;
+}
 async function copy(value, btn) {
   try {
     await navigator.clipboard.writeText(value);
@@ -139,13 +154,36 @@ $$('[data-copy]').forEach(
 const dialog = $('#cinema');
 const video = $('video');
 function play(btn) {
-  $$('[data-clip]').forEach((b) => b.setAttribute('aria-pressed', btn === b));
+  $$('.clips button').forEach((b) => b.setAttribute('aria-pressed', btn === b));
+  dialog.classList.toggle('portrait', Boolean(btn.dataset.poster));
+  if (btn.dataset.poster) video.poster = btn.dataset.poster;
+  else video.removeAttribute('poster');
   video.src = btn.dataset.clip;
   video.play().catch(() => {}); // Native controls remain available if autoplay is disabled.
 }
-$$('[data-clip]').forEach((btn) => (btn.onclick = () => play(btn)));
-$('#watch').onclick = () => {
-  dialog.showModal();
-  play($('[data-clip]'));
+const trailer = $('#intro-film');
+function openFilm(btn) {
+  play(btn);
+  if (!dialog.open) dialog.showModal();
+}
+$$('[data-clip]').forEach((btn) => (btn.onclick = () => openFilm(btn)));
+$('#watch').onclick = () => openFilm($('.clips button'));
+$('#share-film').onclick = (event) => {
+  const target = new URL(location.pathname, location.origin);
+  target.hash = 'film';
+  copy(target.href, event.currentTarget);
 };
-dialog.onclose = () => video.pause();
+dialog.onclose = () => {
+  video.pause();
+  if (location.hash === '#film') {
+    history.replaceState(null, '', location.pathname + location.search);
+    syncLanguageLink();
+  }
+};
+function followFragment() {
+  syncLanguageLink();
+  if (location.hash === '#film') openFilm(trailer);
+  else if (dialog.open) dialog.close();
+}
+window.addEventListener('hashchange', followFragment);
+followFragment();

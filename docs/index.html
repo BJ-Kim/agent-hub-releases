@@ -6,7 +6,7 @@
 <meta property="og:url" content="https://crew.fordy.app/"><meta property="og:title" content="FordyCrew — AI teams for Slack, Telegram and Discord on Mac"><meta property="og:description" content="Connect one bot to Slack, Telegram or Discord. Give every project its own AI team. Ask the manager or @mention a specialist running Codex or Claude Code on your Mac.">
 <meta property="og:type" content="website"><meta property="og:image" content="https://crew.fordy.app/card.png"><meta name="twitter:card" content="summary_large_image">
 <meta property="og:site_name" content="FordyCrew"><meta name="theme-color" content="#10383a">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FordyCrew","alternateName":["포디크루","Agent Hub by Permact"],"author":{"@type":"Organization","name":"Fordy"},"url":"https://crew.fordy.app/","description":"Connect one bot to Slack, Telegram or Discord. Give every project its own AI team. Ask the manager or @mention a specialist running Codex or Claude Code on your Mac.","inLanguage":"en","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 13+ (Apple Silicon)","image":"https://crew.fordy.app/card.png","screenshot":"https://crew.fordy.app/workspace.jpg","downloadUrl":"https://github.com/BJ-Kim/agent-hub-releases/releases/latest/download/FordyCrew_aarch64.dmg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FordyCrew","alternateName":["포디크루","Agent Hub by Permact"],"author":{"@type":"Organization","name":"Fordy"},"url":"https://crew.fordy.app/","description":"Connect one bot to Slack, Telegram or Discord. Give every project its own AI team. Ask the manager or @mention a specialist running Codex or Claude Code on your Mac.","inLanguage":"en","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 13+ (Apple Silicon)","image":"https://crew.fordy.app/card.png","subjectOf":{"@type":"VideoObject","name":"FordyCrew · 20-second tour","description":"Connect one bot to Slack, Telegram or Discord. Give every project its own AI team. Ask the manager or @mention a specialist running Codex or Claude Code on your Mac.","inLanguage":"en","duration":"PT20S","thumbnailUrl":"https://crew.fordy.app/crew-en.jpg","contentUrl":"https://crew.fordy.app/crew-en.mp4","uploadDate":"2026-12-22T13:45:00+09:00"},"screenshot":"https://crew.fordy.app/workspace.jpg","downloadUrl":"https://github.com/BJ-Kim/agent-hub-releases/releases/latest/download/FordyCrew_aarch64.dmg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <link rel="icon" href="./icon.png"><link rel="stylesheet" href="./site.css">
 <script type="module" src="./site.mjs"></script></head>
 <body>
@@ -19,8 +19,8 @@
     <div class="eyebrow"><i></i> Slack &nbsp; / &nbsp; Discord &nbsp; / &nbsp; Telegram</div>
     <h1>One bot.<br>Every project.<br><em>Its own AI team.</em></h1>
     <p>Give one channel a developer and a planner, another a designer and a marketer. Ask the manager to delegate or start with <b>@name</b>. Codex and Claude Code run on your Mac.</p>
-    <div class="cta"><a class="btn primary" href="https://github.com/BJ-Kim/agent-hub-releases/releases/latest/download/FordyCrew_aarch64.dmg"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M17.1 1.3c.2 2.6-2.2 5.4-4.8 5.2-.2-2.6 2.1-5.1 4.8-5.2ZM20.8 8.3c-4.1 2.6-2.6 7.5.7 8.8-1.5 3.6-3.4 6-5.3 5.9-1.6-.1-2.2-.9-3.8-.9-1.5 0-2.8 1-4.1.9C5.6 22.9 2 16.8 2.7 12.1 3.1 8.8 5.6 6.5 8.4 6.5c1.6 0 3 .9 4 .9s2.5-1.1 4.4-1.1c1.6 0 3 .6 4 2Z"/></svg>Download for Mac</a><a href="#start" class="guide">Setup guide ↓</a></div>
-    <small>Apple Silicon · macOS 13+ · Bring a signed-in AI CLI</small>
+    <div class="cta"><a class="btn primary" href="https://github.com/BJ-Kim/agent-hub-releases/releases/latest/download/FordyCrew_aarch64.dmg"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M17.1 1.3c.2 2.6-2.2 5.4-4.8 5.2-.2-2.6 2.1-5.1 4.8-5.2ZM20.8 8.3c-4.1 2.6-2.6 7.5.7 8.8-1.5 3.6-3.4 6-5.3 5.9-1.6-.1-2.2-.9-3.8-.9-1.5 0-2.8 1-4.1.9C5.6 22.9 2 16.8 2.7 12.1 3.1 8.8 5.6 6.5 8.4 6.5c1.6 0 3 .9 4 .9s2.5-1.1 4.4-1.1c1.6 0 3 .6 4 2Z"/></svg>Download for Mac</a><button class="guide" id="intro-film" data-clip="./crew-en.mp4" data-poster="./crew-en.jpg" aria-haspopup="dialog">▶ 20-second tour</button></div>
+    <small>Apple Silicon · macOS 13+ · Bring a signed-in AI CLI · <a class="guide" href="#start">Setup guide ↓</a></small>
   </div>
   <div class="stage" id="demo" aria-label="Interactive example">
     <div class="window">
@@ -32,18 +32,23 @@
       <div id="chat" aria-live="polite" aria-atomic="true"></div>
       <button id="next"></button>
     </div>
-    <small>Switch channels to try another team. Sample messages only.</small>
+    <small>Sample chat. Switch channels to try a different team.
+      <button id="share-scene" class="guide">Copy demo link</button>
+    </small>
   </div>
 </section>
 <section class="tinted" id="tour"><div class="wrap split">
 <div><div class="eyebrow">01 / Inside FordyCrew</div>
 <h2>A different crew for every project.</h2>
 <p>Link a channel or Telegram topic to a folder. Each agent has its own role, model, permissions and conversation. A manager can answer or delegate once to one teammate. Reply in a linked thread to stay with that agent.</p>
-<button class="text" id="watch">▶ &nbsp;Watch five short demos</button>
+<button class="text" id="watch" aria-haspopup="dialog">▶ &nbsp;Watch five short demos</button>
 </div><a href="./workspace.jpg" class="actual"><img loading="lazy" width="1980" height="1245" src="./workspace.jpg" alt="FordyCrew sample workspace with four agents and three schedules"></a>
 </div></section>
-<dialog id="cinema"><form method="dialog"><button aria-label="Close">✕</button></form><h3>Team walkthroughs · Sample data</h3>
-<video controls playsinline preload="none" muted></video><div><button data-clip="./manager.mp4">Ask the manager</button><button data-clip="./direct.mp4">Direct @mention</button><button data-clip="./thread.mp4">Thread reply</button><button data-clip="./projects.mp4">Switch projects</button><button data-clip="./templates.mp4">Share a team</button></div></dialog>
+<dialog id="cinema" aria-label="Demos with sample messages"><form method="dialog"><button aria-label="Close">✕</button></form><h3>Team demo · Sample chat</h3>
+<video controls playsinline preload="none" muted></video>
+<div class="clips"><button data-clip="./manager.mp4">Ask the manager</button><button data-clip="./direct.mp4">Direct @mention</button><button data-clip="./thread.mp4">Thread reply</button><button data-clip="./projects.mp4">Switch projects</button><button data-clip="./templates.mp4">Share a team</button></div>
+<div class="film-actions"><a href="./crew-en.mp4" download>Download the 20s video</a>
+<button id="share-film">Copy video link</button></div></dialog>
 <section id="teams" class="wrap block">
 <div class="eyebrow">02 / Team templates</div>
 <h2>Give your manager a team.</h2>

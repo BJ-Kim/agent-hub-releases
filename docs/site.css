@@ -405,6 +405,27 @@ dialog {
 dialog::backdrop {
   background: #151a16ae;
 }
+.intro .guide { white-space: nowrap; }
+#share-scene { margin-left: 5px; padding: 6px 2px; color: var(--verm); }
+dialog.portrait { width: min(95%, 490px); padding: 16px; }
+dialog.portrait video {
+  display: block;
+  aspect-ratio: 9 / 16;
+  width: auto;
+  height: min(72dvh, calc(94dvh - 165px), 145vw, 800px);
+  margin: 8px auto 16px;
+  border-radius: 12px;
+}
+dialog.portrait .clips { display: none; }
+dialog .film-actions {
+  display: none;
+  margin-top: 14px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  font-weight: 650;
+  color: var(--verm);
+}
+dialog.portrait .film-actions { display: flex; justify-content: space-between; }
 dialog form {
   float: right;
 }
